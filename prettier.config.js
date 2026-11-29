@@ -1,3 +1,3 @@
-import { prettierWithTW } from "@mirite/eslint-config-mirite";
+import { prettierTailwind } from "@rootreeweb/linting";
 
-export default prettierWithTW("./src/app/globals.css");
+export default prettierTailwind("./src/app/globals.css");
