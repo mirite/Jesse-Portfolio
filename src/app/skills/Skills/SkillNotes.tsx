@@ -25,7 +25,9 @@ const SkillNotes = (
 		>
 			<div
 				className="max-w-fit min-w-96 rounded-md bg-white p-6 shadow-2xl dark:bg-black"
-				onClick={(e) => e.stopPropagation()}
+				onClick={(e) => {
+					e.stopPropagation();
+				}}
 			>
 				<Button
 					className="float-right p-1 leading-none"

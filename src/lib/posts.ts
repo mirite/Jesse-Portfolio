@@ -2,9 +2,9 @@ import type { Metadata, ResolvedMetadata } from "next";
 
 import { sources, type Post } from "@/lib/sources";
 
-export interface PostPageProps {
+export type PostPageProps = {
 	params: Promise<{ categorySlug: string; slug: string }>;
-}
+};
 
 /**
  * Generates the Next metadata for a post.
@@ -73,7 +73,7 @@ export async function getPost(
  * @returns All posts.
  */
 export async function getPosts(
-	count: number = 9999,
+	count = 9999,
 	categorySlug?: string,
 ): Promise<Post<unknown>[]> {
 	let posts: Post<unknown>[] = [];

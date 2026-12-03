@@ -8,7 +8,7 @@ import { faEnvelope as faEmail } from "@fortawesome/free-solid-svg-icons";
 
 import type { Social } from "./types";
 
-export * from "./types";
+export type * from "./types";
 export const socials: Social[] = [
 	{
 		icon: faGithub,

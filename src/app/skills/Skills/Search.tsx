@@ -1,10 +1,10 @@
 import type { ReactElement } from "react";
 import React, { useId } from "react";
 
-interface Props {
+type Props = {
 	onChange: (searchTerm: string) => void;
 	searchTerm: string;
-}
+};
 const Search = (props: Props): ReactElement => {
 	const id = useId();
 	return (
@@ -13,7 +13,9 @@ const Search = (props: Props): ReactElement => {
 			<input
 				className={"grow rounded-full!"}
 				id={id}
-				onInput={(e) => props.onChange(e.currentTarget.value)}
+				onInput={(e) => {
+					props.onChange(e.currentTarget.value);
+				}}
 				placeholder={"Search for a skill"}
 				type={"text"}
 				value={props.searchTerm}

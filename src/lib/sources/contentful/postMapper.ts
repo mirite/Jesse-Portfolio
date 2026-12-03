@@ -1,7 +1,7 @@
 import type { Document } from "@contentful/rich-text-types";
 
 import { createSlug } from "../../stringTransforms";
-import { type Post } from "../index";
+import type { Post } from "../index";
 import type { RawPost } from "./types.js";
 
 /**

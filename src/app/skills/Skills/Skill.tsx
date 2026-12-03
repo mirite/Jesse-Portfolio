@@ -33,14 +33,21 @@ const Skill = (skill: SkillType): ReactElement => {
 			<li>
 				<Button
 					className={className}
-					onClick={() => setShowing(true)}
+					onClick={() => {
+						setShowing(true);
+					}}
 					type={"button"}
 				>
 					<span className="mr-1">{name}</span>
 					<FontAwesomeIcon icon={faCommentDots} />
 				</Button>
 				{showing ? (
-					<SkillNotes {...skill} onClose={() => setShowing(false)} />
+					<SkillNotes
+						{...skill}
+						onClose={() => {
+							setShowing(false);
+						}}
+					/>
 				) : null}
 			</li>
 		);

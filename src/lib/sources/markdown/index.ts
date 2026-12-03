@@ -9,7 +9,7 @@ const source: Source<Root> = {
 	getCategories: () => {
 		return [];
 	},
-	getPosts: async function () {
+	async getPosts() {
 		return (await getLocalPosts()).map((p) => ({ ...p, source: this }));
 	},
 };

@@ -5,9 +5,9 @@ import React from "react";
 
 import pic from "../../../../public/Jesse-01.png";
 
-interface Props extends Omit<ImageProps, "alt" | "src"> {
+type Props = Omit<ImageProps, "alt" | "src"> & {
 	assetid: string;
-}
+};
 
 const MyImage: ComponentType<Props> = (props) => {
 	return (

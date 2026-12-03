@@ -5,12 +5,12 @@ import React from "react";
 import Arrow from "@/app/components/Posts/Arrow";
 import { getPrettyDate } from "@/lib";
 
-interface Props {
+type Props = {
 	date?: string;
 	excerpt?: string;
 	link: string;
 	title: string;
-}
+};
 const Card = (props: Props): ReactElement => {
 	const { date, excerpt, link, title } = props;
 	return (

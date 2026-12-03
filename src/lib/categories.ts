@@ -3,9 +3,9 @@ import type { Metadata, ResolvingMetadata } from "next";
 import type { Category } from "@/lib/sources";
 import { sources } from "@/lib/sources";
 
-export interface CategoryPageProps {
+export type CategoryPageProps = {
 	params: Promise<{ categorySlug: string }>;
-}
+};
 
 /**
  * Generates the metadata for a category.

@@ -7,7 +7,7 @@ const Arrow = (): ReactElement => {
 	return (
 		<svg height={32} viewBox={"0 0 500 500"} width={32}>
 			<line
-				className={className + " group-hover:animate-arrow"}
+				className={`${className} group-hover:animate-arrow`}
 				strokeWidth={40}
 				x1={0}
 				x2={330}
@@ -15,7 +15,7 @@ const Arrow = (): ReactElement => {
 				y2={250}
 			/>
 			<line
-				className={className + " group-hover:animate-head"}
+				className={`${className} group-hover:animate-head`}
 				strokeWidth={40}
 				x1={350}
 				x2={250}
@@ -23,7 +23,7 @@ const Arrow = (): ReactElement => {
 				y2={150}
 			/>
 			<line
-				className={className + " group-hover:animate-head"}
+				className={`${className} group-hover:animate-head`}
 				strokeWidth={40}
 				x1={350}
 				x2={250}

@@ -38,9 +38,8 @@ function getThemeFromLocalStorage(): OptionDefinition {
 	}
 	if (localStorage.getItem("theme") === darkModeClass) {
 		return options.Dark;
-	} else {
-		return options.Light;
 	}
+	return options.Light;
 }
 
 const prefersDarkQuery = "(prefers-color-scheme: dark)";

@@ -8,9 +8,9 @@ import Search from "@/app/skills/Skills/Search";
 import SkillLevel from "@/app/skills/Skills/SkillLevel";
 import type { Skill } from "@/lib/skills";
 
-interface Props {
+type Props = {
 	skills: Skill[];
-}
+};
 
 const Skills = (props: Props): ReactElement => {
 	const { skills } = props;

@@ -28,7 +28,7 @@ async function getPosts() {
 const source: Source<Document> = {
 	Component: RichTextRenderer,
 	getCategories,
-	getPosts: async function () {
+	async getPosts() {
 		return (await getPosts()).map((p) => ({ ...p, source: this }));
 	},
 };

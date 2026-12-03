@@ -2,16 +2,10 @@
 	"name": "@mirite/jesse-next",
 	"version": "0.3.3",
 	"private": true,
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/mirite/Jesse-Portfolio.git"
-	},
-	"author": {
-		"name": "Jesse Conner",
-		"email": "me@jesseconner.ca",
-		"url": "https://jesseconner.ca"
-	},
+	"repository": "github:mirite/Jesse-Portfolio",
+	"author": "Jesse Conner <me@jesseconner.ca> (https://jesseconner.ca)",
 	"type": "module",
+	"packageManager": "yarn@4.19.0",
 	"scripts": {
 		"build": "next build",
 		"check": "tsc --noEmit",
@@ -65,6 +59,5 @@
 		"typescript": "6.0.3",
 		"vite": "^8.4.0",
 		"vitest": "^5.1.2"
-	},
-	"packageManager": "yarn@4.19.0"
+	}
 }

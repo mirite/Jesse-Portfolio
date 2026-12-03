@@ -7,18 +7,18 @@ export type Category = {
 	slug: string;
 };
 
-export type Post<T> = {
+export type Post<TContent> = {
 	categorySlug: string;
-	content: T;
+	content: TContent;
 	excerpt: string;
 	posted: string;
 	slug: string;
-	source: Source<T>;
+	source: Source<TContent>;
 	title: string;
 };
 
-export type Source<T> = {
-	Component: ComponentType<{ content: T }>;
+export type Source<TContent> = {
+	Component: ComponentType<{ content: TContent }>;
 	getCategories: () => Category[] | Promise<Category[]>;
-	getPosts: () => Promise<Post<T>[]>;
+	getPosts: () => Promise<Post<TContent>[]>;
 };

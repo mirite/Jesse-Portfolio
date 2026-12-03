@@ -1,7 +1,7 @@
 import { getEntries } from "@/lib/sources/contentful/connector";
 import type { Skill, SkillSkeleton } from "./types";
 
-export * from "./types";
+export type * from "./types";
 /**
  * Gets all the skills.
  *
@@ -40,13 +40,13 @@ export function splitSkillsByProficiency(allSkills: Skill[]): {
 			array: Iterable<T>,
 			key: (item: T, index: number) => K,
 		) {
-			return Array.from(array).reduce(
+			return Array.from(array).reduce<Partial<Record<K, T[]>>>(
 				(result, currentValue, currentIndex) => {
 					(result[key(currentValue, currentIndex)] =
 						result[key(currentValue, currentIndex)] || []).push(currentValue);
 					return result;
 				},
-				{} as Partial<Record<K, T[]>>,
+				{},
 			);
 		};
 	}

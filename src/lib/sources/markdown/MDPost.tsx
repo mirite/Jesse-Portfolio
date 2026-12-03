@@ -8,8 +8,6 @@ type Props = {
 };
 
 /**
- *
- *
  * @param props The props for the component.
  * @returns The component.
  */

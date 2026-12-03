@@ -28,7 +28,9 @@ const MenuToggle = (props: MenuToggleProps): ReactElement => {
 			setScreenWidth(window.innerWidth);
 		};
 		window.addEventListener("resize", handleResize);
-		return () => window.removeEventListener("resize", handleResize);
+		return () => {
+			window.removeEventListener("resize", handleResize);
+		};
 	}, [screenWidth]);
 
 	useEffect(() => {
@@ -61,7 +63,9 @@ const MenuToggle = (props: MenuToggleProps): ReactElement => {
 			{!forceOpen && (
 				<Button
 					className={"relative ml-auto lg:hidden"}
-					onClick={() => setOpen(!open)}
+					onClick={() => {
+						setOpen(!open);
+					}}
 					title={open ? "Close Menu" : "Open Menu"}
 					type={"button"}
 				>

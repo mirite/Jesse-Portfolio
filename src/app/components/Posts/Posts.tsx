@@ -5,9 +5,9 @@ import { Card } from "@/app/components/";
 import MaxWidthContainer from "@/app/layout/MaxWidthContainer";
 import type { Post } from "@/lib/sources";
 
-interface Props {
+type Props = {
 	posts: Post<unknown>[];
-}
+};
 const Posts = (props: Props): ReactElement => {
 	const { posts } = props;
 	return (
@@ -21,7 +21,7 @@ const Posts = (props: Props): ReactElement => {
 						date={post.posted}
 						excerpt={post.excerpt}
 						key={post.slug}
-						link={post.categorySlug + "/" + post.slug}
+						link={`${post.categorySlug}/${post.slug}`}
 						title={post.title}
 					/>
 				))}

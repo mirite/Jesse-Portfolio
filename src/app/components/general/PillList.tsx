@@ -1,5 +1,5 @@
 import type { ReactElement } from "react";
-import React from "react";
+import type React from "react";
 
 const PillList = ({
 	children,
@@ -8,10 +8,9 @@ const PillList = ({
 }: React.HTMLAttributes<HTMLUListElement>): ReactElement => {
 	return (
 		<ul
-			className={
-				"flex flex-wrap justify-start gap-2 bg-linear-to-br from-high to-starter p-1 " +
+			className={`flex flex-wrap justify-start gap-2 bg-linear-to-br from-high to-starter p-1 ${
 				className
-			}
+			}`}
 			{...rest}
 		>
 			{children}

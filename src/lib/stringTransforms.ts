@@ -5,7 +5,7 @@
  * @returns The slugified text
  */
 export function createSlug(text: string): string {
-	return encodeURIComponent(text).toLowerCase().replace(/%20/g, "-");
+	return encodeURIComponent(text).toLowerCase().replaceAll("%20", "-");
 }
 
 /**

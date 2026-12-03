@@ -23,7 +23,7 @@ const Page = async (props: CategoryPageProps): Promise<ReactElement> => {
 				<ul>
 					{posts.map((post) => (
 						<li key={post.slug}>
-							<Link href={categorySlug + "/" + post.slug}>{post.title}</Link>
+							<Link href={`${categorySlug}/${post.slug}`}>{post.title}</Link>
 						</li>
 					))}
 				</ul>
